@@ -171,6 +171,13 @@
             bindings = <&kp LG(LS(S))>;
             label = "M1";
         };
+
+        Fabia_pass: Fabia_pass {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            bindings = <&kp LS(F) &kp A &kp B &kp I &kp A &kp N &kp D &kp E &kp S &kp I &kp R &kp E &kp DOT &kp N0 &kp N2 &kp N0 &kp N3>;
+            label = "FABIA_PASS";
+        };
     };
 
     keymap {
@@ -206,7 +213,7 @@
         LAYER_3 {
             bindings = <
 &trans  &bt BT_SEL 0  &bt BT_SEL 1  &bt BT_SEL 2  &bt BT_CLR_ALL  &soft_off    &trans  &kp F7  &kp F8  &kp F9  &kp F10  &trans
-&trans  &trans        &trans        &trans        &trans          &trans       &trans  &kp F4  &kp F5  &kp F6  &kp F11  &trans
+&trans  &trans        &trans        &trans        &Fabia_pass     &trans       &trans  &kp F4  &kp F5  &kp F6  &kp F11  &trans
 &trans  &trans        &trans        &trans        &trans          &trans       &trans  &kp F1  &kp F2  &kp F3  &kp F12  &kp LEFT_ALT
                                     &trans        &trans          &trans       &trans  &trans  &trans
             >;
